@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+mlruns/
+mlflow.db
+outputs/*.joblib
+outputs/*.pkl
+outputs/*.parquet
+outputs/*.csv
+outputs/*.png
+data/raw/*
+data/processed/*
